@@ -56,7 +56,7 @@ GestionArchivos/
 2. Iniciar Apache.
 3. brir el navegador.
 4. Ingresar a:
-http://localhost/GestionArchivos/ 
+http://localhost/GestionArchivo/index.php
 5. Iniciar sesión utilizando las credenciales configuradas en el archivo includes/config.php.
 - Usuario: admin
 - Contraseña: utpl123
